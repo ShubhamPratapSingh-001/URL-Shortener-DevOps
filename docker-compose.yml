@@ -1,0 +1,17 @@
+
+services:
+  app:
+    build: ./app
+    container_name: url-app
+    ports:
+      - "3000:3000"
+    environment:
+      REDIS_URL: redis://redis:6379
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:alpine
+    container_name: url-redis-compose
+    ports:
+      - "6379:6379"
