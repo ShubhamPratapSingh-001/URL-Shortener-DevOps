@@ -11,13 +11,13 @@ pipeline {
 
         stage('Build Docker Image') {
             steps {
-                bat 'docker build -t url-shortener:jenkins ./app'
+                bat '"C:\\Users\\lenovo\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t url-shortener:jenkins ./app'
             }
         }
 
         stage('Validate Docker Compose') {
             steps {
-                bat 'docker compose config'
+                bat '"C:\\Users\\lenovo\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" compose config'
             }
         }
     }
