@@ -17,8 +17,9 @@ pipeline {
 
         stage('Validate Docker Compose') {
             steps {
-                bat '"C:\\Users\\lenovo\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" compose config'
+                bat '"C:\\Users\\lenovo\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker-compose.exe" config'
             }
         }
     }
 }
+
